@@ -238,6 +238,8 @@ h1 em {
   box-shadow: 0 10px 24px -10px rgba(239, 77, 111, 0.45);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
+/* 버튼 앞 장식 아이콘: .btn-primary의 gap 8px + margin 2px = 10px */
+.btn-icon { height: 22px; width: auto; flex-shrink: 0; margin-right: 2px; }
 .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -12px rgba(239, 77, 111, 0.55); }
 
 .btn-secondary {
