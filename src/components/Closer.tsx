@@ -16,6 +16,7 @@ export default function Closer() {
             rel="noopener noreferrer"
             style={{ justifyContent: "center", minWidth: 220 }}
           >
+            <img className="btn-icon" src="/badges/chrome-web-store.svg" alt="" />
             Chrome에 추가하기
           </a>
         </SignPreview>
