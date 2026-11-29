@@ -646,8 +646,13 @@ section.wrap { padding: 88px 32px; position: relative; }
   pointer-events: none;
 }
 .closer h2 { position: relative; z-index: 1; font-size: 30px; font-weight: 800; margin: 0 0 14px; letter-spacing: -0.01em; }
-.closer p { position: relative; z-index: 1; color: var(--muted-on-mesh); font-size: 15.5px; margin: 0 0 30px; }
+.closer p { position: relative; z-index: 1; color: var(--muted-on-mesh); font-size: 15.5px; margin: 0 auto 30px; max-width: 560px; text-wrap: balance; }
 .closer .btn-primary { position: relative; z-index: 1; }
+
+#install { padding-bottom: 32px; }
+#app { padding-top: 0; }
+.store-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.store-btn { justify-content: center; min-width: 180px; }
 
 footer.wrap {
   padding: clamp(32px, 4vw, 48px) 32px clamp(62px, 6.5vw, 92px);
@@ -785,6 +790,7 @@ footer .brand { font-size: 14px; font-weight: 700; color: var(--ink); letter-spa
   /* 고정폭 mesh 배경이 문서 폭을 800px+로 늘리던 원인 */
   .mesh-hero, .mesh-closer, .mesh-features, .mesh-onboarding { width: 100vw; max-width: 100%; }
   nav.wrap::before { width: 100%; }
+  .store-row { flex-direction: column; align-items: stretch; max-width: 320px; margin: 0 auto; }
 }
 
 @media (max-width: 620px) {
@@ -842,4 +848,5 @@ footer .brand { font-size: 14px; font-weight: 700; color: var(--ink); letter-spa
   h1 { font-size: clamp(28px, 8vw, 34px); }
   img, video { max-width: 100%; }
   .sign-preview-card { max-width: calc(100vw - 32px); }
+  .store-btn { min-width: 0; width: 100%; }
 }
