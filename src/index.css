@@ -660,7 +660,7 @@ section.wrap { padding: 88px 32px; position: relative; }
 .closer p { position: relative; z-index: 1; color: var(--muted-on-mesh); font-size: 15.5px; margin: 0 auto 30px; max-width: 560px; text-wrap: balance; }
 .closer .btn-primary { position: relative; z-index: 1; }
 
-#install { padding-bottom: 32px; }
+#app-intro { padding-bottom: 32px; }
 #app { padding-top: 0; }
 .store-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
 .store-btn { justify-content: center; min-width: 180px; }

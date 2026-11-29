@@ -11,8 +11,8 @@ export default function Landing() {
       <Hero />
       <Features />
       <Onboarding />
-      <AppIntro />
       <Closer />
+      <AppIntro />
       <AppDownload />
     </>
   );
