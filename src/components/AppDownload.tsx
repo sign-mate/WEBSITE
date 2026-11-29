@@ -14,6 +14,7 @@ export default function AppDownload() {
             target="_blank"
             rel="noopener noreferrer"
           >
+            <img className="btn-icon" src="/badges/google-play.svg" alt="" />
             Google Play
           </a>
           <a
@@ -22,6 +23,7 @@ export default function AppDownload() {
             target="_blank"
             rel="noopener noreferrer"
           >
+            <img className="btn-icon" src="/badges/app-store.svg" alt="" />
             App Store
           </a>
         </div>
