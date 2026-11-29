@@ -396,7 +396,18 @@ section.wrap { padding: 88px 32px; position: relative; }
 .feature:hover::after { opacity: 1; }
 .feature-visual { display: flex; align-items: center; margin-bottom: 22px; }
 .feature .feature-visual { height: 300px; }
-.feature .mono { font-size: 11px; color: var(--coral-deep); margin-bottom: 10px; display: block; }
+.feature .mono, .section-head .mono { font-size: 11px; color: var(--coral-deep); margin-bottom: 10px; display: block; }
+.phone-frame {
+  aspect-ratio: 600 / 1097;
+  max-width: 260px;
+  margin: 0 auto 22px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--glass-lift);
+}
+.phone-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .feature h3 { font-size: 17px; font-weight: 700; margin: 0 0 8px; }
 .feature p { font-size: 13.5px; line-height: 1.65; color: #000; margin: 0; }
 
